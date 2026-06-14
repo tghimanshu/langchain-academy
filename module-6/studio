@@ -1,0 +1,13 @@
+LANGSMITH_API_KEY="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"
+LANGSMITH_TRACING_V2=true
+LANGSMITH_PROJECT="langchain-academy"
+# If you are on the EU instance:
+LANGSMITH_ENDPOINT=https://apac.api.smith.langchain.com
+OPENAI_API_KEY=sk-XCvG4rbu-JNgGCNuI4lAdw
+OPENAI_BASE_URL=https://178.128.224.4.sslip.io/v1
+TAVILY_API_KEY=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
+
+# Prod readiness maintained
+# Testing out and supporting prod comms
+# Triage and support UAT Feedbacks
+# Support DocBot
